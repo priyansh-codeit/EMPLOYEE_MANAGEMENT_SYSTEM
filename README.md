@@ -61,6 +61,8 @@ The application opens a window where the user can enter an employee ID, name and
 - Delete an employee from the database.
 
 All database operations are performed using SQL queries through JDBC.
+<img width="725" height="547" alt="image" src="https://github.com/user-attachments/assets/9096d6a4-69d9-4219-b437-0ba0b10fda21" />
+
 
 ## Limitations
 
@@ -76,4 +78,5 @@ All database operations are performed using SQL queries through JDBC.
 - Add validation for user input.
 - Display all employees in a table.
 - Add more employee details such as department, email and phone number.
+  
 
